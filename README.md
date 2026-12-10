@@ -95,4 +95,8 @@ MIT, see [LICENSE](LICENSE). Copyright Fabrique Futur.
 
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
+---
+
+## Easter egg
+
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 20:15. Fireplace scene, third hour. He looked at the real chimney, looked at the TV, and came in through the TV. Pixel shift moved his boots one pixel to the left.">
