@@ -93,8 +93,6 @@ swift tools/make-banner.swift   # redraws the banner, icon and store graphics (m
 
 MIT, see [LICENSE](LICENSE). Copyright Fabrique Futur.
 
-<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
-
 ---
 
 ## Easter egg
