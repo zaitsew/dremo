@@ -89,6 +89,10 @@ swift tools/make-banner.swift   # redraws the banner, icon and store graphics (m
 | [docs/PLAY-STORE.md](docs/PLAY-STORE.md) | Play Console answers |
 | [docs/play/listing](docs/play/listing) | Play listing texts (English, Spanish, Russian) |
 
+## Contributing and security
+
+Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Copyright Fabrique Futur.
