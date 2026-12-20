@@ -1,5 +1,5 @@
 <!-- Pictures: docs/readme/spec.json, drawn by readme-kit. Do not edit the SVGs by hand. -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.svg"><img src="docs/readme/hero-light.svg" alt="Dremo: a calm screen for the TV nobody is watching. Clocks and ambient scenes with synthesized sound for Google TV and Android TV. Building, Android TV, open source, no ads or account." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.svg"><img src="docs/readme/hero-light.svg" alt="Dremo: a calm screen for the TV nobody is watching. Clocks and ambient scenes with synthesized sound for Google TV and Android TV. Live, Android TV, open source, no ads or account." width="100%"></picture>
 
 **When the TV is on and nobody is watching, Dremo shows a big clock or a slow scene with soft sound.**
 Every picture and sound is generated in code, so there are no video or audio files and no asset licences.
