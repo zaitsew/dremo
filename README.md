@@ -3,7 +3,7 @@
 
 **When the TV is on and nobody is watching, Dremo shows a big clock or a slow scene with soft sound.**
 Every picture and sound is generated in code, so there are no video or audio files and no asset licences.
-It is built for the living room: large type and full D-pad control. Status: building.
+It is built for the living room: large type and full D-pad control. Status: on Google Play.
 
 [Docs](docs/index.md) · [Privacy](docs/privacy.md) · [Roadmap](docs/ROADMAP.md)
 
@@ -53,6 +53,10 @@ Paths are under `app/src/main/kotlin/com/fabriquefutur/dremo/`.
 </details>
 
 ## Quick start
+
+Install it from Google Play: <https://play.google.com/store/apps/details?id=com.fabriquefutur.dremo>
+
+Or build it from source and install it with `adb`:
 
 ```sh
 git clone https://github.com/zaitsew/dremo && cd dremo
