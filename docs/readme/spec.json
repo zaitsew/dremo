@@ -4,7 +4,7 @@
   "summary": "Clocks and ambient scenes with synthesized sound for Google TV and Android TV.",
   "accent": "#FDE68A",
   "accent_dark": "#FDE68A",
-  "status": "building",
+  "status": "live",
   "kind": "app",
   "platforms": ["Android TV"],
   "pills": ["Open source", "No ads or account"],

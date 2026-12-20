@@ -148,3 +148,4 @@ screensaver shows the cached forecast only and never fetches; sound is off by de
 | date | version | state |
 |---|---|---|
 | 2026-11-01 | 0.1.0 (1) | first production release, sent for review, full rollout |
+| 2026-12-20 | 0.1.0 | the listing is public on Google Play (checked on the public listing) |
